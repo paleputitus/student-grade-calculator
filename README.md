@@ -1,17 +1,56 @@
-# studentgrade_calculator_app
+# Student Grade Calculator
 
-A new Flutter project.
+A Flutter mobile application that helps users calculate student grades based on subject-wise marks.
+
+## Features
+
+- Student name entry
+- Academic year selection
+- Add and delete subjects
+- Enter marks for individual subjects
+- Input validation (0–100 marks)
+- Automatic total marks calculation
+- Percentage calculation
+- Automatic grade assignment (A+, A, B, C, D)
+- Student results screen
+
+## Technologies Used
+
+- Flutter
+- Dart
+- Material Design
+
+## Grade Criteria
+
+| Percentage | Grade |
+|---|---|
+| 90% and above | A+ |
+| 80% – 89% | A |
+| 70% – 79% | B |
+| 60% – 69% | C |
+| Below 60% | D |
+
+## Project Structure
+
+```text
+lib/
+├── main.dart
+├── welcome_screen.dart
+├── grade_calculator.dart
+├── results_screen.dart
+└── assets/
+    └── images/
+```
 
 ## Getting Started
 
-This project is a starting point for a Flutter application.
+1. Clone this repository.
+2. Open the project in VS Code or Android Studio.
+3. Run `flutter pub get`.
+4. Run `flutter run`.
 
-A few resources to get you started if this is your first Flutter project:
+## Developer
 
-- [Learn Flutter](https://docs.flutter.dev/get-started/learn-flutter)
-- [Write your first Flutter app](https://docs.flutter.dev/get-started/codelab)
-- [Flutter learning resources](https://docs.flutter.dev/reference/learning-resources)
+**Titus**
 
-For help getting started with Flutter development, view the
-[online documentation](https://docs.flutter.dev/), which offers tutorials,
-samples, guidance on mobile development, and a full API reference.
+GitHub: https://github.com/paleputitus
