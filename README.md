@@ -55,10 +55,10 @@ lib/
 ![Welcome Screen](Student_caculator_pngs/welcome_screen.png)
 
 ### Grade Calculator
-![Grade Calculator](Student_caculator_pngs/Grade_caculator.png1)
+![Grade Calculator](Student_caculator_pngs/Grade_caculator.png1.png)
 
 ### Grade Calculator - Second Screenshot
-![Grade Calculator](Student_caculator_pngs/Grade_caculator.png2)
+![Grade Calculator](Student_caculator_pngs/Grade_caculator.png2.png)
 
 ### Results Screen
 ![Results Screen](Student_caculator_pngs/Results_screen.png)
