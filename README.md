@@ -49,6 +49,20 @@ lib/
 3. Run `flutter pub get`.
 4. Run `flutter run`.
 
+## App Screenshots
+
+### Welcome Screen
+![Welcome Screen](Student_caculator_pngs/welcome_screen.png)
+
+### Grade Calculator
+![Grade Calculator](Student_caculator_pngs/Grade_caculator.png1)
+
+### Grade Calculator - Second Screenshot
+![Grade Calculator](Student_caculator_pngs/Grade_caculator.png2)
+
+### Results Screen
+![Results Screen](Student_caculator_pngs/Results_screen.png)
+
 ## Developer
 
 **Titus**
